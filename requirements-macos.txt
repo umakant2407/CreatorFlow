@@ -1,0 +1,3 @@
+# Install into isolated Python 3.12 environments, not system Python.
+mlx-lm==0.32.2
+manim==0.22.1
